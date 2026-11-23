@@ -5,61 +5,6 @@
     "countryAlpha3Code": "FRA",
     "holidays": [
         {
-            "date": "2025-01-01",
-            "holiday": "New Year's Day",
-            "day": "Wednesday"
-        },
-        {
-            "date": "2025-04-21",
-            "holiday": "Easter Monday",
-            "day": "Monday"
-        },
-        {
-            "date": "2025-05-01",
-            "holiday": "Labor Day",
-            "day": "Thursday"
-        },
-        {
-            "date": "2025-05-08",
-            "holiday": "V-E Day",
-            "day": "Thursday"
-        },
-        {
-            "date": "2025-05-29",
-            "holiday": "Ascension Day",
-            "day": "Thursday"
-        },
-        {
-            "date": "2025-06-09",
-            "holiday": "Whit Monday",
-            "day": "Monday"
-        },
-        {
-            "date": "2025-07-14",
-            "holiday": "Bastille Day",
-            "day": "Monday"
-        },
-        {
-            "date": "2025-08-15",
-            "holiday": "Assumption Day",
-            "day": "Friday"
-        },
-        {
-            "date": "2025-11-01",
-            "holiday": "All Saints' Day",
-            "day": "Saturday"
-        },
-        {
-            "date": "2025-11-11",
-            "holiday": "Armistice Day",
-            "day": "Tuesday"
-        },
-        {
-            "date": "2025-12-25",
-            "holiday": "Christmas",
-            "day": "Thursday"
-        },
-        {
             "date": "2026-01-01",
             "holiday": "New Year's Day",
             "day": "Thursday"
@@ -113,7 +58,62 @@
             "date": "2026-12-25",
             "holiday": "Christmas",
             "day": "Friday"
+        },
+        {
+            "date": "2027-01-01",
+            "holiday": "New Year's Day",
+            "day": "Friday"
+        },
+        {
+            "date": "2027-03-29",
+            "holiday": "Easter Monday",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-05-01",
+            "holiday": "Labor Day",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-05-06",
+            "holiday": "Ascension Day",
+            "day": "Thursday"
+        },
+        {
+            "date": "2027-05-08",
+            "holiday": "V-E Day",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-05-17",
+            "holiday": "Whit Monday",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-07-14",
+            "holiday": "Bastille Day",
+            "day": "Wednesday"
+        },
+        {
+            "date": "2027-08-15",
+            "holiday": "Assumption Day",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-11-01",
+            "holiday": "All Saints' Day",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-11-11",
+            "holiday": "Armistice Day",
+            "day": "Thursday"
+        },
+        {
+            "date": "2027-12-25",
+            "holiday": "Christmas",
+            "day": "Saturday"
         }
     ],
-    "updated_on": "2026-01-02T09:34:33"
+    "updated_on": "2026-11-23T05:54:18"
 }

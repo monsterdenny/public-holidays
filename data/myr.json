@@ -15,6 +15,11 @@
             "day": "Wednesday"
         },
         {
+            "date": "2026-03-20",
+            "holiday": "Hari Raya Aidilfitri Holiday",
+            "day": "Friday"
+        },
+        {
             "date": "2026-03-21",
             "holiday": "Hari Raya Aidilfitri",
             "day": "Saturday"
@@ -23,6 +28,11 @@
             "date": "2026-03-22",
             "holiday": "Hari Raya Aidilfitri Holiday",
             "day": "Sunday"
+        },
+        {
+            "date": "2026-03-23",
+            "holiday": "Hari Raya Aidilfitri Holiday",
+            "day": "Monday"
         },
         {
             "date": "2026-05-01",
@@ -68,7 +78,72 @@
             "date": "2026-12-25",
             "holiday": "Christmas Day",
             "day": "Friday"
+        },
+        {
+            "date": "2027-02-06",
+            "holiday": "Chinese New Year",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-02-07",
+            "holiday": "Chinese New Year Holiday",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-03-10",
+            "holiday": "Hari Raya Aidilfitri",
+            "day": "Wednesday"
+        },
+        {
+            "date": "2027-03-11",
+            "holiday": "Hari Raya Aidilfitri Holiday",
+            "day": "Thursday"
+        },
+        {
+            "date": "2027-05-01",
+            "holiday": "Labour Day",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-05-17",
+            "holiday": "Hari Raya Haji",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-05-20",
+            "holiday": "Wesak Day",
+            "day": "Thursday"
+        },
+        {
+            "date": "2027-06-06",
+            "holiday": "Awal Muharram",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-06-07",
+            "holiday": "Birthday of SPB Yang di Pertuan Agong",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-08-15",
+            "holiday": "Maulidur Rasul",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-08-31",
+            "holiday": "National Day",
+            "day": "Tuesday"
+        },
+        {
+            "date": "2027-09-16",
+            "holiday": "Malaysia Day",
+            "day": "Thursday"
+        },
+        {
+            "date": "2027-12-25",
+            "holiday": "Christmas Day",
+            "day": "Saturday"
         }
     ],
-    "updated_on": "2026-01-01T02:11:45"
+    "updated_on": "2026-11-23T05:54:20"
 }

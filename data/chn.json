@@ -5,146 +5,6 @@
     "countryAlpha3Code": "CHN",
     "holidays": [
         {
-            "date": "2025-01-01",
-            "holiday": "New Year's Day",
-            "day": "Wednesday"
-        },
-        {
-            "date": "2025-01-28",
-            "holiday": "Chinese New Year",
-            "day": "Tuesday"
-        },
-        {
-            "date": "2025-01-29",
-            "holiday": "Chinese New Year",
-            "day": "Wednesday"
-        },
-        {
-            "date": "2025-01-30",
-            "holiday": "Chinese New Year",
-            "day": "Thursday"
-        },
-        {
-            "date": "2025-01-31",
-            "holiday": "Chinese New Year",
-            "day": "Friday"
-        },
-        {
-            "date": "2025-02-01",
-            "holiday": "Chinese New Year",
-            "day": "Saturday"
-        },
-        {
-            "date": "2025-02-02",
-            "holiday": "Chinese New Year",
-            "day": "Sunday"
-        },
-        {
-            "date": "2025-02-03",
-            "holiday": "Chinese New Year",
-            "day": "Monday"
-        },
-        {
-            "date": "2025-02-04",
-            "holiday": "Chinese New Year",
-            "day": "Tuesday"
-        },
-        {
-            "date": "2025-04-04",
-            "holiday": "Qingming Festival",
-            "day": "Friday"
-        },
-        {
-            "date": "2025-04-05",
-            "holiday": "Qingming Festival",
-            "day": "Saturday"
-        },
-        {
-            "date": "2025-04-06",
-            "holiday": "Qingming Festival",
-            "day": "Sunday"
-        },
-        {
-            "date": "2025-05-01",
-            "holiday": "Labour Day",
-            "day": "Thursday"
-        },
-        {
-            "date": "2025-05-02",
-            "holiday": "Labour Day",
-            "day": "Friday"
-        },
-        {
-            "date": "2025-05-03",
-            "holiday": "Labour Day",
-            "day": "Saturday"
-        },
-        {
-            "date": "2025-05-04",
-            "holiday": "Labour Day",
-            "day": "Sunday"
-        },
-        {
-            "date": "2025-05-05",
-            "holiday": "Labour Day",
-            "day": "Monday"
-        },
-        {
-            "date": "2025-05-31",
-            "holiday": "Dragon Boat Festival",
-            "day": "Saturday"
-        },
-        {
-            "date": "2025-06-01",
-            "holiday": "Dragon Boat Festival",
-            "day": "Sunday"
-        },
-        {
-            "date": "2025-06-02",
-            "holiday": "Dragon Boat Festival",
-            "day": "Monday"
-        },
-        {
-            "date": "2025-10-01",
-            "holiday": "National Day and Mid-Autumn Festival",
-            "day": "Wednesday"
-        },
-        {
-            "date": "2025-10-02",
-            "holiday": "National Day and Mid-Autumn Festival",
-            "day": "Thursday"
-        },
-        {
-            "date": "2025-10-03",
-            "holiday": "National Day and Mid-Autumn Festival",
-            "day": "Friday"
-        },
-        {
-            "date": "2025-10-04",
-            "holiday": "National Day and Mid-Autumn Festival",
-            "day": "Saturday"
-        },
-        {
-            "date": "2025-10-05",
-            "holiday": "National Day and Mid-Autumn Festival",
-            "day": "Sunday"
-        },
-        {
-            "date": "2025-10-06",
-            "holiday": "National Day and Mid-Autumn Festival",
-            "day": "Monday"
-        },
-        {
-            "date": "2025-10-07",
-            "holiday": "National Day and Mid-Autumn Festival",
-            "day": "Tuesday"
-        },
-        {
-            "date": "2025-10-08",
-            "holiday": "National Day and Mid-Autumn Festival",
-            "day": "Wednesday"
-        },
-        {
             "date": "2026-01-01",
             "holiday": "New Year's Day",
             "day": "Thursday"
@@ -308,7 +168,152 @@
             "date": "2026-10-07",
             "holiday": "National Day",
             "day": "Wednesday"
+        },
+        {
+            "date": "2027-01-01",
+            "holiday": "New Year's Day",
+            "day": "Friday"
+        },
+        {
+            "date": "2027-01-02",
+            "holiday": "New Year's Day",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-01-03",
+            "holiday": "New Year's Day",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-02-05",
+            "holiday": "Chinese New Year",
+            "day": "Friday"
+        },
+        {
+            "date": "2027-02-06",
+            "holiday": "Chinese New Year",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-02-07",
+            "holiday": "Chinese New Year",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-02-08",
+            "holiday": "Chinese New Year",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-02-09",
+            "holiday": "Chinese New Year",
+            "day": "Tuesday"
+        },
+        {
+            "date": "2027-02-10",
+            "holiday": "Chinese New Year",
+            "day": "Wednesday"
+        },
+        {
+            "date": "2027-02-11",
+            "holiday": "Chinese New Year",
+            "day": "Thursday"
+        },
+        {
+            "date": "2027-02-12",
+            "holiday": "Chinese New Year",
+            "day": "Friday"
+        },
+        {
+            "date": "2027-02-13",
+            "holiday": "Chinese New Year",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-04-03",
+            "holiday": "Qingming Festival",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-04-04",
+            "holiday": "Qingming Festival",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-04-05",
+            "holiday": "Qingming Festival",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-05-01",
+            "holiday": "Labour Day",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-05-02",
+            "holiday": "Labour Day",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-05-03",
+            "holiday": "Labour Day",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-05-04",
+            "holiday": "Labour Day",
+            "day": "Tuesday"
+        },
+        {
+            "date": "2027-05-05",
+            "holiday": "Labour Day",
+            "day": "Wednesday"
+        },
+        {
+            "date": "2027-06-09",
+            "holiday": "Dragon Boat Festival",
+            "day": "Wednesday"
+        },
+        {
+            "date": "2027-09-15",
+            "holiday": "Mid-Autumn Festival",
+            "day": "Wednesday"
+        },
+        {
+            "date": "2027-10-01",
+            "holiday": "National Day",
+            "day": "Friday"
+        },
+        {
+            "date": "2027-10-02",
+            "holiday": "National Day",
+            "day": "Saturday"
+        },
+        {
+            "date": "2027-10-03",
+            "holiday": "National Day",
+            "day": "Sunday"
+        },
+        {
+            "date": "2027-10-04",
+            "holiday": "National Day",
+            "day": "Monday"
+        },
+        {
+            "date": "2027-10-05",
+            "holiday": "National Day",
+            "day": "Tuesday"
+        },
+        {
+            "date": "2027-10-06",
+            "holiday": "National Day",
+            "day": "Wednesday"
+        },
+        {
+            "date": "2027-10-07",
+            "holiday": "National Day",
+            "day": "Thursday"
         }
     ],
-    "updated_on": "2026-01-02T09:34:32"
+    "updated_on": "2026-11-23T05:54:16"
 }
